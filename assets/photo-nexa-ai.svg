@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="bg" cx="68%" cy="44%" r="72%">
+      <stop offset="0%" stop-color="#484b9e"/>
+      <stop offset="38%" stop-color="#1e224d"/>
+      <stop offset="76%" stop-color="#0f1229"/>
+      <stop offset="100%" stop-color="#090b18"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9ad8ff" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#5d7eff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#3c46a8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2ecff"/>
+      <stop offset="32%" stop-color="#b9c6ec"/>
+      <stop offset="68%" stop-color="#5f6ea8"/>
+      <stop offset="100%" stop-color="#272c58"/>
+    </linearGradient>
+    <linearGradient id="rimWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e4a988" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#9bc9ff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#5e68e4" stop-opacity="0.2"/>
+    </linearGradient>
+    <filter id="blurSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="blurXs" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="545" cy="220" r="190" fill="url(#glowCyan)" filter="url(#blurSoft)"/>
+  <circle cx="240" cy="370" r="140" fill="#c06c4a" opacity="0.16" filter="url(#blurSoft)"/>
+
+  <!-- Atmospheric holographic bokeh particles -->
+  <g opacity="0.85">
+    <circle cx="620" cy="128" r="18" fill="#77b6ff" opacity="0.28" filter="url(#blurXs)"/>
+    <circle cx="670" cy="224" r="11" fill="#b4d6ff" opacity="0.45"/>
+    <circle cx="595" cy="308" r="16" fill="#899eff" opacity="0.32" filter="url(#blurXs)"/>
+    <circle cx="715" cy="164" r="7" fill="#d9eaff" opacity="0.5"/>
+    <circle cx="655" cy="346" r="6" fill="#f0c8b0" opacity="0.45"/>
+    <circle cx="255" cy="120" r="9" fill="#9fb6ff" opacity="0.25" filter="url(#blurXs)"/>
+    <circle cx="192" cy="260" r="5" fill="#d9c6ff" opacity="0.3"/>
+  </g>
+
+  <!-- Subtle light arcs -->
+  <path d="M510 85 C630 135, 675 265, 595 405" fill="none" stroke="url(#rimWarm)" stroke-width="1.5" opacity="0.5"/>
+  <path d="M540 120 C625 180, 645 270, 580 370" fill="none" stroke="#a6c8ff" stroke-width="1" stroke-dasharray="4 10" opacity="0.45"/>
+
+  <!-- Sleek humanoid AI profile silhouette -->
+  <g transform="translate(275, 52)">
+    <!-- Shoulders & Neck -->
+    <path d="M72 448 L96 368 C118 358 142 350 162 340 L195 294 L250 318 L244 448 Z" fill="url(#metal)" opacity="0.92"/>
+    <path d="M126 355 L178 448" stroke="#1a1f45" stroke-width="3" opacity="0.55"/>
+    <path d="M168 338 L215 448" stroke="#b9d4ff" stroke-width="2" opacity="0.55"/>
+
+    <!-- Head Profile -->
+    <path d="M132 108
+             C122 142, 118 182, 128 228
+             C138 278, 174 328, 224 334
+             C254 337, 274 316, 276 292
+             C277 278, 272 269, 276 258
+             C284 246, 290 237, 286 226
+             C281 215, 278 210, 282 199
+             C294 185, 304 176, 299 162
+             C292 146, 286 130, 284 114
+             C278 58, 232 28, 182 38
+             C154 44, 140 74, 132 108 Z"
+          fill="url(#metal)" stroke="url(#rimWarm)" stroke-width="2.5"/>
+
+    <!-- Panel seam lines -->
+    <path d="M174 44 C194 94, 198 156, 190 218 C185 262, 194 300, 214 331" fill="none" stroke="#1e2450" stroke-width="2.2" opacity="0.5"/>
+    <path d="M148 164 C166 164, 182 162, 200 156" fill="none" stroke="#9acdff" stroke-width="1.6" opacity="0.7"/>
+
+    <!-- Luminous AI eye -->
+    <ellipse cx="268" cy="144" rx="13" ry="5.5" fill="#d9f0ff" opacity="0.95"/>
+    <ellipse cx="268" cy="144" rx="22" ry="11" fill="#7cb8ff" opacity="0.35" filter="url(#blurXs)"/>
+
+    <!-- Ear node ring -->
+    <circle cx="195" cy="186" r="18" fill="#20254f" stroke="#9ecbff" stroke-width="2" opacity="0.85"/>
+    <circle cx="195" cy="186" r="8" fill="#7eb4ff" opacity="0.85"/>
+  </g>
+</svg>
